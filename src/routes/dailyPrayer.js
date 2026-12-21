@@ -1,10 +1,12 @@
 import express from "express";
 import dailyReadingHandler from "../../api/daily-reading.js";
+import dailyReadingsEnHandler from "../../api/daily-readings-en.js";
 import { getDailyHomily } from "../services/dailyHomily.js";
 
 const router = express.Router();
 
 router.get("/daily-reading", dailyReadingHandler);
+router.get("/daily-readings-en", dailyReadingsEnHandler);
 
 router.get("/daily-homily", async (req, res) => {
   try {
